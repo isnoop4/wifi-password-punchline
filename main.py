@@ -2,10 +2,10 @@
 
 import os
 
-# One breath, turn at the end: the printer is the one stuck on the old password.
+# One breath, turn at the end: wanting in means saying the word out loud.
 LINE = (
-    "I changed the Wi-Fi password, and now the printer is "
-    "the only one here still living in the past."
+    "I set the Wi-Fi password to 'commitment'—now anyone "
+    "who wants in has to say it out loud."
 )
 assert 1 <= len(LINE) <= 140 and "\n" not in LINE
 
